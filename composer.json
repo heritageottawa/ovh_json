@@ -1,0 +1,210 @@
+{
+    "name": "drupal/legacy-project",
+    "description": "Project template for Drupal projects with composer following drupal/drupal layout",
+    "type": "project",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/drupal",
+    "support": {
+        "docs": "https://www.drupal.org/docs/user_guide/en/index.html",
+        "chat": "https://www.drupal.org/node/314178"
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:heritageottawa/ho_migrate_fields.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:heritageottawa/b5subtheme.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:heritageottawa/wk_commerce.git"
+        }
+    ],
+    "require": {
+        "composer/installers": "^2.0",
+        "drupal/address": "^2.0",
+        "drupal/admin_toolbar": "^3.5",
+        "drupal/antibot": "^2.0",
+        "drupal/backup_migrate": "^5.1",
+        "drupal/better_exposed_filters": "^7.0",
+        "drupal/block_class": "^4.0",
+        "drupal/block_visibility_groups": "^2.0",
+        "drupal/block_visibility_groups_admin": "^2.0",
+        "drupal/bootstrap5": "^4.0",
+        "drupal/bootstrap_layout_builder": "^2.2",
+        "drupal/bpmn_io": "^2.0",
+        "drupal/ckeditor": "^1.0",
+        "drupal/commerce": "^2.40",
+        "drupal/commerce_cart_flyout": "^1.12",
+        "drupal/commerce_checkout_order_fields": "^1.2",
+        "drupal/commerce_license": "^3.0",
+        "drupal/commerce_registration": "^3.1",
+        "drupal/commerce_stripe": "^1.1",
+        "drupal/commerce_variation_add_to_cart": "^2.0",
+        "drupal/config_delete": "^2.0",
+        "drupal/core-composer-scaffold": "10.5.4",
+        "drupal/core-project-message": "10.5.4",
+        "drupal/core-recommended": "10.5.4",
+        "drupal/core-vendor-hardening": "^10.3",
+        "drupal/creative_responsive_theme": "^3.0",
+        "drupal/delete_all": "^3.0",
+        "drupal/devel": "^5.3",
+        "drupal/devel_entity_updates": "^4.2",
+        "drupal/devel_php": "^1.7",
+        "drupal/draggableviews": "^2.1",
+        "drupal/easy_email": "^3.0",
+        "drupal/easy_install_d10": "10.x-dev@dev",
+        "drupal/eca": "^2.1",
+        "drupal/eca_commerce": "^2.1",
+        "drupal/editablefields": "^1.0",
+        "drupal/entityqueue": "^1.9",
+        "drupal/examples": "^4.0",
+        "drupal/facets": "^3.0",
+        "drupal/feeds": "^3.0@RC",
+        "drupal/feeds_tamper": "^2.0@beta",
+        "drupal/field_group": "^3.6",
+        "drupal/field_permissions": "^1.4",
+        "drupal/field_tools": "^1.0@alpha",
+        "drupal/fieldblock": "^2.3",
+        "drupal/flexslider": "^3.0@alpha",
+        "drupal/gin": "^3.0@rc",
+        "drupal/gin_toolbar": "^1.0@rc",
+        "drupal/group": "^3.2",
+        "drupal/image_field_caption": "^2.0",
+        "drupal/imce": "^3.1",
+        "drupal/inline_entity_form": "^3.0@RC",
+        "drupal/inline_formatter_field": "^4.0",
+        "drupal/l10n_client": "^3.0@alpha",
+        "drupal/mail_login": "^4.0",
+        "drupal/masquerade": "^2.0",
+        "drupal/meaofd": "^1.0",
+        "drupal/media_migration": "^1.0@alpha",
+        "drupal/menu_block": "^1.14",
+        "drupal/menu_condition": "^1.4",
+        "drupal/menu_per_role": "^1.8",
+        "drupal/menu_position": "^1.2",
+        "drupal/migrate_devel": "^3.0",
+        "drupal/migrate_plus": "^6.0",
+        "drupal/migrate_source_csv": "^3.7",
+        "drupal/migrate_tools": "^6.0",
+        "drupal/migrate_upgrade": "^4.0",
+        "drupal/mimemail": "^2.0",
+        "drupal/name": "^1.0",
+        "drupal/pathauto": "^1.13",
+        "drupal/pathologic": "^2.0@alpha",
+        "drupal/photoswipe": "^4.0",
+        "drupal/quick_node_clone": "^1.18",
+        "drupal/rabbit_hole": "^2.0@beta",
+        "drupal/readmore": "^2.0@alpha",
+        "drupal/recaptcha": "^3.4",
+        "drupal/redirect": "^1.11",
+        "drupal/registration": "^3.4",
+        "drupal/search_api": "^1.38",
+        "drupal/seo_checklist": "^5.2",
+        "drupal/seven": "^1.0",
+        "drupal/showcase_lite": "^1.5",
+        "drupal/stage_file_proxy": "^3.1",
+        "drupal/superfish": "^1.8",
+        "drupal/symfony_mailer": "^1.6",
+        "drupal/symfony_mailer_lite": "^2.0",
+        "drupal/tamper": "^1.0@alpha",
+        "drupal/token": "^1.15",
+        "drupal/viewfield": "^3.0@beta",
+        "drupal/views_bootstrap": "^5.4",
+        "drupal/views_bulk_edit": "^3.0",
+        "drupal/views_bulk_operations": "^4.3",
+        "drupal/views_data_export": "^1.5",
+        "drupal/views_database_connector": "^2.0",
+        "drupal/views_field_view": "^1.0@beta",
+        "drupal/views_linkarea": "^2.0",
+        "drupal/views_migration": "^1.2",
+        "drupal/views_send": "^2.0@RC",
+        "drupal/views_slideshow": "^5.0",
+        "drupal/webform": "^6.2",
+        "drupal/weight": "^3.6",
+        "drush/drush": "^13.5",
+        "ho/b5subtheme": "dev-main",
+        "ho/ho_migrate_fields": "dev-main",
+        "ho/wk_commerce": "dev-main"
+    },
+    "conflict": {
+        "drupal/drupal": "*"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "drupal/core-composer-scaffold": true,
+            "drupal/core-project-message": true,
+            "drupal/core-vendor-hardening": true,
+            "phpstan/extension-installer": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "php-http/discovery": true
+        },
+        "sort-packages": true
+    },
+    "extra": {
+        "drupal-scaffold": {
+            "locations": {
+                "web-root": "public_html/"
+            }
+        },
+        "installer-paths": {
+            "public_html/core": [
+                "type:drupal-core"
+            ],
+            "public_html/libraries/{$name}": [
+                "type:drupal-library"
+            ],
+            "public_html/modules/contrib/{$name}": [
+                "type:drupal-module"
+            ],
+            "public_html/profiles/contrib/{$name}": [
+                "type:drupal-profile"
+            ],
+            "public_html/themes/contrib/{$name}": [
+                "type:drupal-theme"
+            ],
+            "drush/Commands/contrib/{$name}": [
+                "type:drupal-drush"
+            ],
+            "public_html/modules/custom/{$name}": [
+                "type:drupal-custom-module"
+            ],
+            "public_html/profiles/custom/{$name}": [
+                "type:drupal-custom-profile"
+            ],
+            "public_html/themes/custom/{$name}": [
+                "type:drupal-custom-theme"
+            ]
+        },
+        "drupal-core-project-message": {
+            "include-keys": [
+                "homepage",
+                "support"
+            ],
+            "post-create-project-cmd-message": [
+                "<bg=blue;fg=white>                                                         </>",
+                "<bg=blue;fg=white>  Congratulations, you’ve installed the Drupal codebase  </>",
+                "<bg=blue;fg=white>  from the drupal/legacy-project template!               </>",
+                "<bg=blue;fg=white>                                                         </>",
+                "",
+                "<bg=yellow;fg=black>Next steps</>:",
+                "  * Install the site: https://www.drupal.org/docs/installing-drupal",
+                "  * Read the user guide: https://www.drupal.org/docs/user_guide/en/index.html",
+                "  * Get support: https://www.drupal.org/support",
+                "  * Get involved with the Drupal community:",
+                "      https://www.drupal.org/getting-involved",
+                "  * Remove the plugin that prints this message:",
+                "      composer remove drupal/core-project-message"
+            ]
+        }
+    }
+}
